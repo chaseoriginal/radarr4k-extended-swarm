@@ -1,0 +1,26 @@
+services:
+  radarr4k-extended:
+    image: lscr.io/linuxserver/radarr:7.0.3.10918-ls329
+    container_name: radarr4k-extended-swarm
+    environment:
+    - PUID=1000
+    - PGID=33
+    - TZ=America/Chicago
+    volumes:
+    - radarr4k-extended-swarm_config:/config
+    - /media/Multimedia/Movies:/movies
+    - /media/Multimedia/Incoming:/downloads
+    ports:
+    - target: 7878
+      published: 7881
+      protocol: tcp
+      mode: host
+    deploy:
+      placement:
+        constraints:
+        - node.labels.deployment.target.radarr4kextended == true
+      restart_policy:
+        condition: any
+volumes:
+  radarr4k-extended-swarm_config:
+    name: radarr4k-extended-swarm_config
