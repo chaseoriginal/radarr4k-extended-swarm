@@ -7,7 +7,7 @@ unrated editions. It is a peer of `radarr4k-swarm`, not a replacement for it.
 |---|---|
 | Purpose | Holds the 4K extended cut of a movie; `radarr4k-swarm` holds the 4K theatrical |
 | Root folder | `/movies/4K-Extended` -> host `/media/Multimedia/Movies/4K-Extended` |
-| Host port | 7881 (host mode) |
+| Host port | 7881 (host mode, pinned to ore-dock-110-6) |
 | Live service | `svc:radarr4k-extended-swarm_radarr4k-extended` |
 | Git repo | https://github.com/chaseoriginal/radarr4k-extended-swarm |
 | Compose file | `docker-compose.yml` |
